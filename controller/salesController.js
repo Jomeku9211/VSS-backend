@@ -1236,6 +1236,7 @@ exports.checkStocks = async (req, res) => {
     if (guardfilm) query.guardfilm = guardfilm;
     if (thickness) query.thickness = thickness;
     if (width) query.width = width;
+    
 
     // Query the database using the constructed query object
     let filteredData = await stock.findOne(query);
